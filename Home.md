@@ -1,6 +1,6 @@
 # Holocuties wiki
 
-# Functional
+## Functional
 
 * Play animation and audio at the touch of a button **(Done)**
 * playback without delays or lags **(Done)**
