@@ -1,1 +1,5 @@
 # Holocuties wiki
+
+## Plan
+
+* 
